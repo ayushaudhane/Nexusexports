@@ -1,0 +1,6 @@
+[build]
+  # Install dependencies before building so `next` is always available,
+  # even in build environments that skip the automatic install step.
+  # npm install is a fast no-op when node_modules is already up to date.
+  command = "npm install && npm run build"
+  publish = ".next"
