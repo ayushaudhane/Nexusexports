@@ -1,0 +1,13 @@
+name = "nexus-exports"
+main = ".open-next/worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "www.nexusexports.in", custom_domain = true },
+  { pattern = "nexusexports.in", custom_domain = true }
+]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"

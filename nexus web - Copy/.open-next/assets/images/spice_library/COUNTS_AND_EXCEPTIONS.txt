@@ -1,0 +1,23 @@
+Nexus International Exports — image counts
+
+.: 1 images
+01_Whole_Red_Chilli/Byadgi: 4 images
+01_Whole_Red_Chilli/Sannam_S4_334: 4 images
+01_Whole_Red_Chilli/Teja_S17: 4 images
+02_Chilli_Powder/Byadgi: 4 images
+02_Chilli_Powder/Sannam_S4_334: 3 images
+02_Chilli_Powder/Teja_S17: 4 images
+03_Turmeric_Powder/Erode: 4 images
+03_Turmeric_Powder/Lakadong: 4 images
+03_Turmeric_Powder/Waigaon: 3 images
+04_Turmeric_Finger/Alleppey: 4 images
+04_Turmeric_Finger/Lakadong: 4 images
+04_Turmeric_Finger/Waigaon: 2 images
+05_Cumin_Seeds/Machine_Cleaned: 4 images
+05_Cumin_Seeds/Singapore_Quality: 4 images
+05_Cumin_Seeds/Sortex_Cleaned: 4 images
+
+Exceptions:
+- Chilli Powder / Sannam S4 334: 3 unique clean exact-variety images.
+- Turmeric Finger / Waigaon: 2 unique clean exact-variety images.
+No duplicate was padded into these folders.
