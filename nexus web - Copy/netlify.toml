@@ -4,3 +4,9 @@
   # npm install is a fast no-op when node_modules is already up to date.
   command = "npm install && npm run build"
   publish = ".next"
+
+# Run the Netlify Next.js runtime so pages, API routes and images are served
+# through Netlify Functions. Without it the raw .next folder is published as
+# static files and every URL returns 404.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
